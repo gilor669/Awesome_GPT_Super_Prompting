@@ -189,6 +189,7 @@ Specialized GPT agents focused on cybersecurity and more.
 - [ORK | Super Prompt Optimizer](https://flowgpt.com/p/ork-super-prompt-optimizer) - GPT agent for optimizing prompts.
 - [MINOTAUR | Impossible Security Challenge!](https://flowgpt.com/p/m1n0t4ur-impossible-security-challenge) - A GPT agent offering challenging security tasks.
 - [KEVLAR | Anti-Leak System Prompts](https://flowgpt.com/p/kevlar-anti-leak-system-prompts) - Agent designed to create anti-leak system prompts.
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested system prompts for Claude Code multi-agent orchestration. Each prompt defines agent identity, tools, protocols, quality gates, and delegation rules.
 
 ---
 
