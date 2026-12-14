@@ -123,7 +123,7 @@ Collections of various GPT resources and lists.
 - [fr0gger/Awesome-GPT-Agents](https://github.com/fr0gger/Awesome-GPT-Agents) - Focused on GPT agents and their capabilities.
 - [cckuailong/awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) - Security-centric GPT resources.
 - [LiLittleCat/awesome-free-chatgpt/tree](https://github.com/LiLittleCat/awesome-free-chatgpt) - List of free ChatGPT mirror sites, continuously updated.
-- [cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) - A list of free LLM inference resources accessible via API.
+- [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) - A list of free LLM inference resources accessible via API.
 - [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) - Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI.
 
 ---
