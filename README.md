@@ -189,6 +189,7 @@ Tools to create AI Automations.
 
 - [make.com](https://www.make.com/en) - Connect any app, data source, or AI model. Build and manage automations and AI agents – visually, in code, or with a prompt.
 - [patl4588/metercall-launch](https://metercall.ai/?v=a&src=github) - The new layer of the internet. 21M APIs. 727 modules. One prompt.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
